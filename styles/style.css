@@ -69,6 +69,10 @@ ol {
 .content__list-container {
   height:298px;
   overflow-y:auto;
+  display:flex;
+  gap: 30px;
+  flex-direction:column;
+  position: relative;
 }
 
 .content__details {
@@ -77,4 +81,240 @@ ol {
   display:flex;
   flex-direction:column;
   gap: 26px;
+}
+
+.result__video-container {
+  width:711px;
+  height:386px;
+  margin-bottom: 16px;
+  position:relative;
+
+}
+
+.result__video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.content__list {
+  display:flex;
+  flex-direction:column;
+  gap:30px;
+
+}
+
+
+.content__video-card {
+  display:flex;
+  flex-direction:row;
+  align-items:flex-start;
+
+}
+
+.content__video-card-thumbnail {
+  height: 103px;
+  min-width:194px;
+  object-fit:cover;
+  object-position: center;
+}
+
+.content__video-card-description-container {
+  flex-grow:1;
+}
+
+.search-form__fieldset-title {
+  font-size:18px;
+  font-weight: 400;
+  margin-bottom:5px;
+  line-height: 100%;
+}
+
+.title {
+  font-style: normal;
+  font-size:75px;
+  font-weight: 700;
+  line-height: 94%;
+  text-transform: uppercase;
+  font-family: 'Oswald', sans-serif;
+}
+
+.content__accent {
+  color: #545050;
+}
+
+.content__card-link {
+  text-decoration:none;
+  color:#fff;
+  display:block;
+  cursor: pointer;
+}
+
+.content__video-card-title {
+  font-family: 'Oswald', sans-serif;
+  font-size:30px;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-style:normal;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.content__video-card-description {
+  line-height: 16.2px;
+  font-weight: 400;
+  font-family: 'Fira Sans Condensed', sans-serif;
+  font-size: 18px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  overflow: hidden;
+}
+
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.search-form__checkbox-list {
+  display:flex;
+  gap: 15px;
+}
+
+.search-form__fieldset {
+  border:none;
+}
+
+.search-form__label {
+  display:flex;
+  flex-direction: row;
+  align-items: center;
+  width: fit-content;
+  gap:5px;
+  cursor: pointer;
+}
+
+.search-form__textfield {
+  color:#fff;
+  font-family: 'Fira Sans Condensed', sans-serif;
+  border-top: 1px solid #fff;
+  border-bottom: 1px solid #fff;
+  border-left: none;
+  border-right: none;
+  background-color: transparent;
+  width:225px;
+  height:27px;
+  gap:10px;
+  appearance: none;
+  font-size: 18px;
+}
+
+.search-form__textfield::placeholder {
+  color:rgb(255 255 255 / 0.7);
+}
+
+.search-form__textfield:focus {
+  outline:none;
+}
+
+.search-form__label:has(:focus-visible) {
+  outline: 1px solid #fff;
+  outline-offset: 1px;
+}
+
+.search-form__pseudo-checkbox {
+  width:19px;
+  height:19px;
+  border: 1px solid #fff;
+  padding: 1px;
+}
+
+.search-form__pseudo-checkbox::after {
+  content: "";
+  display:block;
+  height:100%;
+  width:100%;
+  background-color:white;
+  opacity: 0;
+}
+
+.search-form__checkbox:checked +.search-form__pseudo-checkbox::after {
+  opacity:1;
+}
+
+.search-form__label:hover .search-form__label-text {
+  text-decoration: underline;
+}
+
+.button {
+  border: 1px solid #fff;
+  background-color: transparent;
+  color: #fff;
+  font-family: 'Fira Sans Condensed', sans-serif;
+  font-size: 18px;
+  cursor: pointer;
+
+}
+
+.search-form__submit-button {
+  width:194;
+  height:34px;
+  align-self: flex-end;
+}
+
+.more-button {
+  width:100%;
+  height: 34px;
+}
+
+.button:hover {
+  text-decoration: underline;
+}
+
+.button:active {
+  background-color: #545050;
+
+}
+
+.button:focus{
+  outline:none;
+}
+
+.button:focus-visible {
+  outline: 1px solid #fff;
+  outline-offset: 1px;
+}
+
+.content__card-link_current {
+  background-color: #545050;
+}
+
+.content__card-link_current:active {
+  background-color: #545050;
+}
+
+.content__card-link_current:hover {
+  text-decoration: underline;
+}
+
+.content__card-link_current:focus {
+  outline:none;
+}
+
+.content__card-link_current:focus-visible {
+  outline: 1px solid #fff;
+  outline-offset: 1px;
+}
+
+.content__list-item {
+  padding-left: 3px;
+  padding-right: 3px;
 }
